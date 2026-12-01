@@ -8,6 +8,8 @@ import Register from "./pages/Register.jsx";
 import Agents from "./pages/Agents.jsx";
 import Properties from "./pages/Properties.jsx";
 import Blog from "./pages/Blog.jsx";
+import BlogDetail from "./pages/BlogDetail.jsx"
+import Contact from "./pages/Contact.jsx";
 
 function App() {
     return (
@@ -33,6 +35,8 @@ function App() {
                 <Route path="/Agents" element={<Agents />} />
                 <Route path="/Properties" element={<Properties />} />
                 <Route path="/Blog" element={<Blog />} />
+                <Route path="/Blog/:id" element={<BlogDetail />} />
+                <Route path="/Contact" element={<Contact />} />
             </Routes>
         </>
     );

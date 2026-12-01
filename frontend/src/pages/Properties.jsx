@@ -2,9 +2,10 @@ import { useNavigate } from "react-router-dom";
 import { JAVA_BACKEND_URL } from "../utils/config";
 import { useEffect, useMemo, useState,useRef } from "react";
 import Navbar from "../components/jsx/Navbar.jsx";
-import { ChevronDown, MapPin, SlidersHorizontal, Search, X, RotateCcw, Heart, Grid, List } from "lucide-react";
+import { ChevronDown, MapPin, SlidersHorizontal, Search, X, RotateCcw, Heart, Grid, List, Bed, Bath, Maximize, Lock } from "lucide-react";
 import axios from "axios";
 import "./css/Properties.css";
+import Footer from "../components/jsx/Footer.jsx";
 
 const API_URL = `${JAVA_BACKEND_URL}`;
 
@@ -550,7 +551,15 @@ export default function Properties() {
                                     </div>
 
                                     <div className="property-specs">
-
+                                        <span>
+                                            <Bed size={14} />{property.beds}
+                                        </span>
+                                        <span>
+                                            <Bath size={14} />{property.baths}
+                                        </span>
+                                        <span>
+                                            <Maximize size={14} />{property.sqft}
+                                        </span>
                                     </div>
                                 </div>
                             </div>
@@ -558,6 +567,160 @@ export default function Properties() {
                     </div>
                 </div>
             </div>
+
+            <Footer />
+
+            {/* Register First Modal for Guest Users */}
+            {showRegisterModal && (
+                <div className="register-modal-overlay">
+                    <div className="register-modal-content">
+                        <button className="modal-close-btn" onClick={() => setShowRegisterModal(false)}>
+                            <X size={20} />
+                        </button>
+
+                        <div className="register-modal-header">
+                            <div className="modal-icon-badge">
+                                <Lock size={32} />
+                            </div>
+                            <h2>Please Register First</h2>
+                            <p>To view complete details, save favorites, or schedule site visits for{" "}
+                                <strong>{selectedPropertyTitle}</strong>, please create an account or sign in to your UEstateVHQ account.
+                            </p>
+                        </div>
+
+                        <div className="register-modal-actions">
+                            <button className="modal-btn modal-btn-primary" onClick={() => navigate("/Register")}>
+                                <UserPlus size={18} /> Register Now
+                            </button>
+                            <button className="modal-btn modal-btn-outline" onClick={() => navigate("/Login")}>
+                                <LogIn size={18} /> Login
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            )}
+
+            {/* Embedded CSS for Modal Styling */}
+            <style>
+                {`.register-modal-overlay {
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: rgba(15, 23, 42, 0.65);
+                background-filter: blur(5px);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 9999;
+                padding: 20px;
+                animation: modalFadeIn 0.25s ease-out;
+                }
+                @keyframes modalFadeIn {
+                from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); }}
+                
+                .register-modal-content {
+                position: relative;
+                background: #ffffff;
+                border-radius: 20px;
+                padding: 36px 32px;
+                max-width: 460px;
+                width: 100%;
+                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+                text-align: center;
+                border: 1px solid #e2e8f0;}
+                
+                .modal-close-btn {
+                position: absolute;
+                top: 16px;
+                right: 16px;
+                background: #f1f5f9;
+                border: none;
+                border-radius: 50%;
+                width: 36px;
+                height: 36px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #64748b;
+                cursor: pointer;
+                transition: background-color 0.2s ease, color 0.2s ease;}
+                
+                .modal-close-btn:hover {
+                background: #e2e8f0;
+                color: #0f172a;}
+                
+                .modal-icon-badge {
+                width: 68px;
+                height: 68px;
+                margin: 0 auto 20px auto;
+                border-radius: 50%;
+                background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+                color: #2563eb;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);}
+                
+                .register-modal-header h2 {
+                font-size: 22px;
+                font-weight: 800;
+                color: #0f172a;
+                margin: 0 0 12px 0;
+                letter-spacing: -0.3px;}
+                
+                .register-modal-header p {
+                font-size: 14.5px;
+                color: #64748b;
+                line-height: 1.6;
+                margin: 0 0 28px 0;
+                }
+                
+                .register-modal-actions {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                }
+                
+                .modal-btn {
+                width: 100%;
+                height: 48px;
+                border-radius: 12px;
+                font-size: 15px;
+                font-weight: 700;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                cursor: pointer;
+                transition: all 0.2s ease;
+                }
+                
+                .modal-btn-primary {
+                background-color: #2563eb;
+                color: #ffffff;
+                border: none;
+                box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+                }
+                
+                .modal-btn-primary:hover {
+                background-color: #1d4ed8;
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+                }
+                
+                .modal-btn-outline {
+                background-color: #ffffff;
+                color: #2563eb;
+                border: 2px solid #2563eb;
+                }
+                
+                .modal-btn-outline:hover {
+                background-color: #eff6ff;
+                transform: translateY(-2px);
+                }`}
+            </style>
         </div>
-    )
+    );
 }

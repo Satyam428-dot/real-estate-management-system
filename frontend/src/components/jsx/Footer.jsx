@@ -9,12 +9,12 @@ export default function Footer() {
                     <h6>UEstate</h6>
                     <a href="/">About</a>
                     <a href="/">Carrers</a>
-                    <a href="/">Contact</a>
+                    <a href="/Contact">Contact</a>
                 </div>
 
                 <div className="footer-section">
                     <h6>RESOURCES</h6>
-                    <a href="/">Blog</a>
+                    <a href="/Blog">Blog</a>
                     <a href="/">FAQs</a>
                     <a href="/">Support</a>
                 </div>
