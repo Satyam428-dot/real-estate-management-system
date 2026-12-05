@@ -1,5 +1,6 @@
 import Navbar from "../components/jsx/Navbar";
 import "./css/Contact.css";
+import Footer from "../components/jsx/Footer";
 
 const officeDetails = [{
     title: "Visit Our Office",
@@ -23,7 +24,7 @@ export default function Contact() {
             <section className="page-hero contact-hero">
                 <div className="page-hero-content">
                     <p className="page-kicker">CONTACT UEstateVHQ</p>
-                    <h1>Let&pos;s Help You Find The Right Property Faster</h1>
+                    <h1>Let's Help You Find The Right Property Faster</h1>
                     <p className="page-subtext">Reach our team for buying, renting, listing, or property management support.</p>
                 </div>
             </section>
@@ -69,13 +70,27 @@ export default function Contact() {
                                     <input type="tel" className="form-control" placeholder="Enter your phone number" />
                                 </div>
 
-                                
+                                <div className="col-12">
+                                    <label className="form-label">Subject</label>
+                                    <input type="text" className="form-control" placeholder="How can we help you?" />
+                                </div>
+
+                                <div className="col-12">
+                                    <label className="form-label">Message</label>
+                                    <textarea className="form-control" rows="6" placeholder="Tell us about your property needs"></textarea>
+                                </div>
+
+                                <div className="col-12">
+                                    <button type="submit" className="btn btn-primary contact-btn">SEND MESSAGE</button>
+                                </div>
                             </form>
                         </div>
                     </div>
                 </div>
             </section>
         </main>
+
+        <Footer />
         </>
-    )
+    );
 }

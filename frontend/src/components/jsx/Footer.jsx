@@ -7,16 +7,16 @@ export default function Footer() {
             <div className="footer-container">
                 <div className="footer-section">
                     <h6>UEstate</h6>
-                    <a href="/">About</a>
-                    <a href="/">Carrers</a>
+                    <a href="/About">About</a>
+                    <a href="/Careers">Carrers</a>
                     <a href="/Contact">Contact</a>
                 </div>
 
                 <div className="footer-section">
                     <h6>RESOURCES</h6>
                     <a href="/Blog">Blog</a>
-                    <a href="/">FAQs</a>
-                    <a href="/">Support</a>
+                    <a href="/FAQs">FAQs</a>
+                    <a href="/Support">Support</a>
                 </div>
 
                 <div className="footer-section">

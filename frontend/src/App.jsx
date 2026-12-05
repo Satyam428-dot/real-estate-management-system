@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
+//Public Pages
 import Home from "./pages/Home.jsx";
 import LoginPage from "./pages/Login.jsx";
 import Register from "./pages/Register.jsx";
@@ -10,6 +11,7 @@ import Properties from "./pages/Properties.jsx";
 import Blog from "./pages/Blog.jsx";
 import BlogDetail from "./pages/BlogDetail.jsx"
 import Contact from "./pages/Contact.jsx";
+import About from "./pages/About.jsx";
 
 function App() {
     return (
@@ -37,6 +39,7 @@ function App() {
                 <Route path="/Blog" element={<Blog />} />
                 <Route path="/Blog/:id" element={<BlogDetail />} />
                 <Route path="/Contact" element={<Contact />} />
+                <Route path="/About" element={<About />} />
             </Routes>
         </>
     );
