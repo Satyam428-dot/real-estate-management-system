@@ -8,7 +8,7 @@ export default function Footer() {
                 <div className="footer-section">
                     <h6>UEstate</h6>
                     <a href="/About">About</a>
-                    <a href="/Careers">Carrers</a>
+                    <a href="/Career">Career</a>
                     <a href="/Contact">Contact</a>
                 </div>
 

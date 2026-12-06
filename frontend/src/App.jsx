@@ -12,6 +12,7 @@ import Blog from "./pages/Blog.jsx";
 import BlogDetail from "./pages/BlogDetail.jsx"
 import Contact from "./pages/Contact.jsx";
 import About from "./pages/About.jsx";
+import Career from "./pages/Career.jsx";
 
 function App() {
     return (
@@ -40,6 +41,7 @@ function App() {
                 <Route path="/Blog/:id" element={<BlogDetail />} />
                 <Route path="/Contact" element={<Contact />} />
                 <Route path="/About" element={<About />} />
+                <Route path="/Career" element={<Career />} />
             </Routes>
         </>
     );
