@@ -105,14 +105,14 @@ export default function About() {
                         </div>
 
                         <div className="col-lg-6">
-                            <div clasName="about-section-heading">
+                            <div className="about-section-heading">
                                 <span className="section-label">OUR STORY</span>
-                                <h2>Redifining Real Estate Management.
+                                <h2>Redefining Real Estate Management.
                                     <span>Find Your Perfect Home</span>
                                 </h2>
                                 <p>UEstateVHQ is a real estate management platform designed to make property transactions and management easier, faster and more organized.</p>
-                                <p>We bring buyers, property owners and administarators together through a centralized platform where users can explore property listing, manage inquiries, schedule visits and handle booking requests.</p>
-                                <p>Our goal is to simplify the real estate experience through technology, transperancy and convenience.</p>
+                                <p>We bring buyers, property owners and administrators together through a centralized platform where users can explore property listing, manage inquiries, schedule visits and handle booking requests.</p>
+                                <p>Our goal is to simplify the real estate experience through technology, transparency and convenience.</p>
                                 <Link to="/Contact" className="about-text-link">Get in Touch
                                 <span>➡️</span>
                                 </Link>
@@ -129,7 +129,7 @@ export default function About() {
                         <div className="col-md-6">
                             <div className="purpose-card mission-card">
                                 <span className="section-label">OUR MISSION</span>
-                                <h2>Making Property Descisions Easier</h2>
+                                <h2>Making Property Decisions Easier</h2>
                                 <p>Our mission is to simplify real estate activities by providing a user-friendly platform that connects buyers and property owners while making property discovery and management more efficient.</p>
                             </div>
                         </div>
@@ -153,7 +153,7 @@ export default function About() {
                         <span className="section-label">WHY CHOOSE US?</span>
                         <h2>Everything You Need,</h2>
                         <span>ALL in One Place</span>
-                        <p>We combine convenience, accesibility and technology to deliver a seamless real estate experience.</p>
+                        <p>We combine convenience, accessibility and technology to deliver a seamless real estate experience.</p>
                     </div>
 
                     <div className="row g-4">
@@ -199,7 +199,7 @@ export default function About() {
                     <div className="about-cta-content">
                         <span className="section-label">LET's GET STARTED</span>
                         <h2>Your Next Home Awaits</h2>
-                        <p>Discover proeprties, connect with owners and experience a smarter way to find your dream home.</p>
+                        <p>Discover properties, connect with owners and experience a smarter way to find your dream home.</p>
                         <Link to="/Properties" className="about-primary-btn">Discover Properties<span>➡️</span></Link>
                     </div>
                 </div>

@@ -1,6 +1,7 @@
 import Navbar from "../components/jsx/Navbar.jsx";
 import { Link } from "react-router-dom";
 import "../pages/css/Career.css";
+import Footer from "../components/jsx/Footer.jsx";
 
 const benefits = [
     {
@@ -65,6 +66,29 @@ const openings = [
         description:
             "Assist customers with property inquiries, client communication and property requirements.",
         skills: "Communication, Customer Relationship, Sales"
+    }
+];
+
+const steps = [
+    {
+        number: "01",
+        title: "Explore Opportunities",
+        description: "Find a position that matches your interests and skills."
+    },
+    {
+        number: "02",
+        title: "Submit Application",
+        description: "Share your resume and relevant professional details."
+    },
+    {
+        number: "03",
+        title: "Interview Process",
+        description: "Connect with our team and showcase your abilities."
+    },
+    {
+        number: "04",
+        title: "Start Your Journey",
+        description: "Take the next step and grow with UEstateVHQ."
     }
 ];
 
@@ -179,8 +203,42 @@ export default function Career() {
             </section>
 
             {/*application process*/}
-            
+            <section className="career-process career-spacing">
+                <div className="container">
+                    <div className="career-heading-center">
+                        <span className="career-section-label">HOW TO JOIN US?</span>
+                        <h2>Your Journey Starts <span>With Four Steps</span></h2>
+                    </div>
+                    <div className="row g-4">
+                        {steps.map((step) => (
+                            <div className="col-sm-6 col-lg-3" key={step.number}>
+                                <div className="career-step-card">
+                                    <span className="career-step-number">{step.number}</span>
+                                    <h3>{step.title}</h3>
+                                    <p>{step.description}</p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/*Call to Action*/}
+            <section className="career-cta">
+                <div className="container">
+                    <div className="career-cta-content">
+                        <span className="career-section-label">LET's Build Together</span>
+                        <h2>Don't See The Right Role?
+                            <br />We'd Still Love To Hear From You.
+                        </h2>
+                        <p>Send us your resume and tell us how you can contribute to the UEstateVHQ team.</p>
+                        <a href="mailto:satyamthegreat1995@gmail.com?subject=Career%200Oppurtunity%20at%20UEstateVHQ" className="career-primary-btn">Send Your Resume <span>➡️</span></a>
+                    </div>
+                </div>
+            </section>
         </main>
+
+        <Footer />
         </>
     );
 }
