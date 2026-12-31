@@ -83,7 +83,7 @@ public class SecurityConfig {
 					.requestMatchers(HttpMethod.PUT, "/blogs/**").authenticated()
 					.requestMatchers(HttpMethod.PATCH, "/blogs/**").authenticated()
 					.requestMatchers(HttpMethod.DELETE, "/blogs/**").authenticated()
-					.anyRequest().permitAll());
+					.anyRequest().authenticated());
 		
 		return http.build();
 		    
